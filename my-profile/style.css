@@ -1,0 +1,63 @@
+body {
+  background-color: #F7F7F7;
+  color: #333333;
+  font-family: 'Open Sans', sans-serif;
+  text-align: center;
+  margin: 0;
+}
+
+.container {
+  width: 700px;
+  margin: 40px auto;
+  background: white;
+  padding: 40px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+  border-radius: 4px;
+}
+
+.img-circle {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  object-fit: cover;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+/* Les icônes de réseaux sociaux */
+.list-inline {
+  list-style: none;
+  padding: 0;
+  display: flex;          /* ← aligne les icônes en ligne */
+  justify-content: center; /* ← centre horizontalement */
+  gap: 30px;              /* ← espace entre les icônes */
+  margin: 20px auto;
+}
+
+.list-inline li {
+  display: inline-block;
+}
+
+.list-inline i {
+  font-size: 55px;        /* ← icônes plus grandes (était 40px) */
+  color: #333333;
+}
+
+.list-inline i:hover {
+  color: #FF530D;
+}
+
+.btn-blue {
+  background-color: #1a1a1a;
+  color: white;
+  padding: 15px 30px;
+  border-radius: 4px;
+  text-decoration: none;
+  display: inline-block;
+  font-weight: bold;
+  transition: background-color 0.3s ease;
+}
+
+.btn-blue:hover {
+  background-color: #FF530D;
+  color: white;
+}
